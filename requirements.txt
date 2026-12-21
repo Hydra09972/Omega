@@ -1,0 +1,2 @@
+pynput; sys.platform == "win32"
+evdev; sys.platform == "linux"
