@@ -3,9 +3,9 @@ from datetime import datetime
 from pathlib import Path
 
 URLS = {
-    "1": ("google", "https://www.google.com"),
-    "2": ("digite sua url aqui", "https://www.exemplo.com"),
-}    
+    "1": ("youtube", "https://www.youtube.com"),
+    "2": ("Insira sua URL aqui", "https://www.exemplo.com")
+}
 
 
 terminais = {

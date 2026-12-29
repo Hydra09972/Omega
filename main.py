@@ -5,7 +5,7 @@ from complemento import escrever_log
 
 digitado = ""
 if __name__ == "__main__":    
-    gatilho = None #insera seu gatilho aqui
+    gatilho = None #insira seu gatilho aqui
     if not gatilho:
         escrever_log("erro", "gatilho nao encontrado")
         sys.exit("ERRO! favor verificar os logs")
