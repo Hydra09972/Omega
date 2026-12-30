@@ -1,10 +1,13 @@
 import os
 from datetime import datetime
 from pathlib import Path
+from urls_goon import URLS
 
 URLS = {
-    "1": ("youtube", "https://www.youtube.com"),
-    "2": ("Insira sua URL aqui", "https://www.exemplo.com")
+    "1": ("Youtube", "https://www.youtube.com"),
+    "2": ("Insira sua url aqui", "https://www.exemplo.com"),
+    "EX": ("Sair da ferramenta", "_"),
+    "PP": ("pesquisa exatamente oque voce quer", "_")
 }
 
 

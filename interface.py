@@ -29,27 +29,27 @@ def painel():
         arte()
         for endereco, (conteudo, _) in URLS.items():
             print(F"[{endereco}]: {conteudo}")
-        print("[EX]: Sair da ferramenta")
-        print("[PP]: pesquise exatamente oque voce quer\n")
         print("Digite sua decisao logo abaixo:")
-        decisao = input(">>>").strip().lower()
+        decisao = input(">>>").strip().upper()
         if  decisao in URLS:
-            pesquisar(verificar_url(URLS[decisao][1]))
-            print("Verifique seu navegador padrao")
-            input("Pressione ENTER pra continuar...")
+            match decisao:
+                case "EX":
+                    print("Saindo...")
+                    time.sleep(1)
+                    break
+                case "PP":
+                    print("Digite logo abaixo exatamente oque vc quer pesquisar:")
+                    pesquisa = input(">>>")
+                    pesquisar(verificar_url(pesquisa))
+                    input("Pressione ENTER pra continuar...")
+                case _:
+                    pesquisar(verificar_url(URLS[decisao][1]))
+                    print("Verifique seu navegador padrao")
+                    input("Pressione ENTER pra continuar...")
         else:
-            print("Decisao nao reconhecida!")
-            time.sleep(3)
-        match decisao:
-            case "ex":
-                print("\nSaindo...")
-                escrever_log("ok", "sessao encerrada")
-                break
-            case "pp":
-                print("\nDigite logo abaixo oque voce quer pesquisar exatamente:")
-                pesquisa = input(">>>")
-                pesquisar(pesquisa)
-                input("Pressione ENTER pra continuar...")
+            escrever_log("erro", F" escolha: {decisao} Nao encontrada")
+            print("Escolha nao encontrada")
+            time.sleep(2)
     limpar()
                     
 if __name__ == "__main__":

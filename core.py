@@ -54,7 +54,7 @@ def pesquisar(url):
     if webbrowser.open(url):
         escrever_log("ok", "pesquisado com sucesso!")
     else:
-        escrever_log("falha", "nao foi possivel pesquisar")
+        escrever_log("falha", "nao foi possivel realizar a pesquisa")
 
 if __name__ == "__main__":
     print("Panam, tamtam panam")
