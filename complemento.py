@@ -1,7 +1,6 @@
 import os
 from datetime import datetime
 from pathlib import Path
-from urls_goon import URLS
 
 URLS = {
     "1": ("Youtube", "https://www.youtube.com"),
